@@ -1,4 +1,6 @@
 # 功能介绍
+> If you need English or other version, please try translator of your browser. Google Translate in Google Chrome is recommended.
+
 ## 项目
 进行编辑工作前，用户需要新建一个项目，或者打开一个已有项目。项目的工程文件一般以 cyl 为后缀。推荐每个项目都以独立文件夹的形式存储，且工作文件都存储在该文件夹内。以下是项目的文件结构举例：
 ```
