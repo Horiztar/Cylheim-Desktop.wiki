@@ -1,3 +1,14 @@
+# v2.1
+* Custom message events now support color labels.
+* Temporary tempo list is no longer shared across charts.
+* Addressed an issue that double-clicking on the title bar at the top of the screen to maximize the window would revert to its original state.
+* Update the sponsor list.
+---
+* 自定义提示事件现在支持颜色标签。
+* 各个谱面不再共享临时速度列表。
+* 修正在屏幕顶部双击标题栏最大化窗口时会恢复原状的问题。
+* 更新赞助名单。
+
 # v2.0.3
 * Addressed an issue that the page direction was incorrect after modifying pages.
 ---
