@@ -1,5 +1,5 @@
-# Welcome to the Cylheim-Windows wiki!
-易用、现代化 UI 的 Cytus II 制谱器。
+# Welcome to the Cylheim wiki!
+> If you need English or other version, please try translator of your browser. Google Translate in Google Chrome is recommended.
 ## 运行平台
 * [.NET Core 6.0 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/6.0)
 * 可安装以上运行库的 Windows 系统，推荐使用 Windows 10。
