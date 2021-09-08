@@ -1,3 +1,267 @@
+# v2.0.3
+* Addressed an issue that the page direction was incorrect after modifying pages.
+---
+* 修正修改页面长后页面方向不正确的问题。
+
+# v2.0.2
+* Updated translations.
+* Addressed an issue of ignoring interval in parameter setting of generating events.
+* Addressed an issue that the shortcut is invalid after modifying the default installation location.
+---
+* 更新翻译。
+* 修正生成事件的参数设置中忽略间隔失效的问题。
+* 修正修改默认安装位置后快捷方式无效的问题。
+
+
+# v2.0.1
+* Added quantities of drop notes to chart statistics.
+* When opening a recent project, it will ask whether to remove the project if it is invalid.
+* Separate player will now stop when opening dialogs.
+* New button in toolbar to switch between separate player and embedded player.
+* Addressed an issue that the note cannot be moved back to its original position when it is moved.
+* Addressed an issue that the spectrum would be stuck for a short time when opening the standalone player again.
+* Addressed an issue that the file name did not change when applying a template.
+* Addressed an issue that the procedure may be terminated unexpectedly when checking the chart.
+* Addressed an issue that the previous procedure could not be stopped when re-checking the chart.
+---
+* 谱面统计新增下落音符类型的数量。
+* 打开最近的项目时，如果项目失效，会询问是否移除该项目。
+* 现在打开对话框时会停止分离式播放器。
+* 工具栏新增切换分离式播放器和嵌入式播放器的按钮。
+* 修正移动音符时无法移回原位的问题。
+* 修正再次打开独立预览窗口时频谱会短时间内不动的问题。
+* 修正添加谱面中套用模板时文件名没有变化的问题。
+* 修正检查谱面时可能会意外终止的问题。
+* 修正重新检查谱面时不能停止上一次的结果添加到列表的问题。
+
+
+# v2.0
+* **Cylheim is now distributed as an installer, and it is recommended that users of older versions re-download the installer to perform the installation process instead of using the built-in update. The installer will automatically complete the installation of the prerequisites.**
+* Redesigned clipboard and added copy-paste and delete of page structure (pages only, no other elements).
+* New display for potential chart exceptions in the status bar, and the procedure of detecting exceptions will auto run in real time.
+* Improved the detection mechanism for chart exceptions, now note overlap detection will be within a small range.
+* New chart statistics, the entry point is the indicator of chart notes in the status bar.
+* You can now drag and drop files to the chart list to quickly import them.
+* The sidebar can now be unlocked and moved freely.
+* New toggle "Play/Stop" and "Play/Stop Here" settings.
+* New setting for customizing hit sound, the original customization method has been removed.
+* Added "New blank .cyl project file" to the System Explorer context menu, and you may set it in Cylheim settings.
+* Added option to reset all settings.
+* New function for re-download Cylheim.
+* Added command line run to open a preview window directly without starting the main window.
+  * --player <project file> <chart file> [--size=<size> | --fullscreen] [--speed=<speed>] [--offhitsound] [--offmillionmaster]
+* New context menu for recently opened items in startup pages.
+* New context menu for page structures and more page editing operations, and bolded table items for the current page.
+* Scanlines can now be moved by dragging the slider on the left while in editing mode.
+* Undo and Redo now can control tempo list operations in Tempo Manager.
+* Added a handful of new key shortcuts.
+* The main page now displays simple prompts when a project or chart is not open.
+* New preview has been added to the chart info dialog.
+* New toggle for the million master animation of the separate preview window.
+* Refactored the audio spectrum animation to make it more similar to that in game, and * addressed the issue that executing the spectrum animation when hiding the spectrum.
+* Adjusted the scanline entry and exit animations.
+* Parameters for generating events can now be stored.
+* Manual modification in note manager can now be freely open or close.
+* Now AR editing will be automatically enabled if the AR properties were not default values.
+* It is now possible to double-click on a tempo in the tempo list to modify it.
+* The position function parameter is now preserved when editing page structures.
+* A new "Add and Apply" button has been added to the tempo manager.
+* Playback is now automatically stopped when switching between charts.
+* Improved autosave and autosave will not repeat when no action is executed.
+* Most of the scrolling is now smooth, and the size of the scroll bars has been reduced.
+* Redesigned the settings page.
+* Adjusted some animations.
+* Adjusted the font of menu.
+* Added some tooltips.
+* Addressed an issue when the focus of the interface was taken by the button, the space shortcut did not work properly.
+* Addressed an issue that the playback lead duration was not effective.
+* Addressed more issues.
+* Update the sponsor list.
+---
+* **Cylheim 现在以安装包形式分发，推荐旧版本用户重新下载安装包执行安装过程，而不是使用内置更新。安装程序会自动完成先决条件的安装。**
+* 重新设计剪贴板，并新增页面段落结构的复制粘贴和删除功能（仅页面，不包括其他元素）。
+* 状态栏新增显示谱面潜在问题的数量，并且实时检测谱面潜在问题的过程会实时运行。
+* 完善谱面潜在问题检测机制，添加更多检测项，并且音符重叠检测现在会介于一个小范围内。
+* 新增谱面信息统计，入口在状态栏音符数量处。
+* 现在可以拖拽文件到谱面列表来快速导入谱面。
+* 现在可以解锁并自由移动侧边栏。
+* 新增切换“播放/停止”和“播放/停在此处”设置。
+* 新增自定义打击效果音的设置，原自定义方法已被移除。
+* 新增系统资源管理器右键菜单的“新建空白 .cyl 项目文件”（安装包会自动完成，否则需要在 Cylheim 设置中另行设置）。
+* 新增重置所有设置选项。
+* 新增重新下载 Cylheim 功能。
+* 新增命令行运行直接打开独立预览窗口，不启动主窗口。
+  * --player <project file> <chart file> [--size=<size> | --fullscreen] [--speed=<speed>] [--offhitsound] [--offmillionmaster]）
+* 启动页面的最近打开项新增右键菜单。
+* 页面管理新增右键菜单以及更多页面编辑操作，并加粗显示当前页的表格项。
+* 现在可以在编辑状态下拖动扫描线左侧滑块来移动扫描线。
+* 现在撤销和重做可以控制速度管理中对速度列表的操作。
+* 添加少量新的快捷键。
+* 未打开项目或谱面时，主界面现在会显示简单的提示操作。
+* 谱面信息对话框新增预览。
+* 独立预览窗口的设置新增 million master 动画的开关。
+* 重构音频频谱动画逻辑，使其更符合游戏效果，并修正隐藏频谱后再执行频谱动画会报错的问题。
+* 调整扫描线进入和退出动画，使其更符合游戏的显示效果。
+* 现在生成事件的参数会被存储。
+* 音符管理的手动修改现在可自由开启或关闭。
+* 现在打开 AR 属性被修改过的谱面会自动启用 AR 编辑。
+* 现在可以在速度列表双击某一速度来对其修改。
+* 现在编辑页面分配时，位置函数参数会被保留。
+* 速度管理新增“添加并应用”按钮。
+* 现在切换谱面时会自动停止播放。
+* 调整自动保存的逻辑，长时间没有操作时不会重复自动保存。
+* 大部分界面的滚动现在变为平滑滚动，并缩小滚动条所占位置。
+* 重新设计设置界面。
+* 调整部分动画。
+* 调整菜单的字体。
+* 补充部分工具提示。
+* 修正界面焦点被按钮夺取而导致空格快捷键无法正常工作的问题。
+* 修复提前播放时间失效的问题。
+* 更新赞助名单。
+
+
+# v1.8.4
+* Added crash difficulty scheme and Ilka style scheme,
+###
+* 新增 crash 难度颜色和 Ilka 主题颜色。
+
+
+# v1.8.3
+* Addressed an issue of updater. Manual update is needed from version 1.8 to 1.8.2.
+* Added architecture info to About page.
+---
+* 修正在线更新的问题。1.8 - 1.8.2 版本的程序需要手动更新。
+* 关于页面显示程序架构版本。
+
+# v1.8.2
+* Addressed an issue that the curve tool does not display the preview.
+---
+* 修正曲线工具不显示预览的问题。
+
+
+# v1.8.1
+* Addressed an issue that the player background color is incorrect.
+* Fixed possible lag when adding notes.
+* Addressed an issue that that some interface colors are incorrect.
+* Addressed an issue of alt key shortcut not working, and change the toggle highlight note to shortcut key function.
+* Addressed an issue when deleting multiple bookmarks.
+* Removed clicking externally to close the dialogs in the "Difficulty Info" and "Cytoid Level Compiler" dialogs.
+* No longer cross-architecture upgrade. Modified the .NET installation script to install only the runtime environment of the same architecture as the program.
+* Addressed an issue of new project.
+* Addressed an issue that other windows may appear between the main window and the separated player.
+* Addressed an issue that action controller doesn't work properly after throwing exceptions.
+---
+* 修正播放器背景颜色不正确的问题。
+* 修正添加音符时可能出现的卡顿情况。
+* 修正部分界面颜色不正确的问题。
+* 修正 alt 键快捷键失效的问题，并将切换高亮音符修改为快捷键功能。
+* 移除“谱面信息”和“导出关卡”对话框的点击外部关闭对话框功能。
+* 不再跨架构升级。修改 .NET 安装脚本，仅安装与程序相同架构的运行环境。
+* 修正新建项目功能的异常。
+* 修正其他窗口可能出现在主窗口和悬浮窗口之间的问题。
+* 修正出错后动作控制器异常的问题。
+
+
+# v1.8
+* New setting for the speed of grid line display.
+* Users can now press the Tab key to toggle the highlight among nearby notes.
+* Used the color picker dialog instead of the color picker popup.
+* Adjusted the dialog UI.
+* Adjusted the UI transition.
+* Changed the order of the sidebars.
+* Addressed an issue when deleting multiple bookmarks.
+* Addressed an issue that filling speed value will be wrong when speed list is empty.
+* Addressed an issue that other windows may appear between the main window and the separated player.
+* Addressed an issue when filling notes between the same tick note.
+* Addressed an issue when deleting multiple bookmarks.
+* Addressed an issue that dragging clipboard objects may be wrong.
+* Updated the list of sponsors. *Thank you for having you*
+---
+* 新增格线显示速度的设置。
+* 现在可以按 Tab 键在附近的 note 之间切换高亮状态。
+* 使用拾色器对话框替代拾色器弹窗。
+* 调整对话框 UI。
+* 调整 UI 切换动画。
+* 改变侧边栏菜单的顺序。
+* 修正删除多个书签时出错的问题。
+* 修正速度列表为空时填写速度值会出错的问题。
+* 修正其他窗口可能出现在主窗口和悬浮窗口之间的问题。
+* 修正在同 tick 音符之间填充音符时出错的问题。
+* 修正拖动剪贴板对象可能出错的问题。
+* 更新赞助名单。*感谢有你*
+
+
+# v1.7.8
+* Addressed an issue that the editor did not update the note selection status normally after using the separated player.
+* Addressed an issue when repeatedly tapping the play button when using the separated player.
+* Addressed an issue when using the batch script to install .NET after downloading.
+---
+* 修正使用悬浮播放器后编辑器不能正常更新音符选择状态的问题。
+* 修正使用悬浮播放器时重复点播放按钮会出错的问题。
+* 修正使用 .NET 安装脚本下载 .NET 后无法安装的问题。
+
+# v1.7.7
+* Addressed an issue that adding note type may be wrong.
+---
+* 修正插入音符类型可能错误的问题。
+
+# v1.7.6
+* Addressed an issue that separated player causes the program to stop rendering. *Finally...*
+* Addressed an issue that setting page jumping fails.
+---
+* 修正悬浮播放窗口导致程序渲染停止的问题。*终于解决了*
+* 修正设置页面跳转失败的问题。
+
+# v1.7.5
+* Settings button added to the quick bar.
+* The editor now responds properly to actions performed after moving the mouse outside.
+* Addressed an issue that some editor controls were incorrectly colored when opening the chart.
+* Addressed an issue that the 32-bit program dll file version did not match and the program could not be updated.
+* Addressed an issue when adding drag notes.
+* Addressed an issue that multiple clipboard items cannot be deleted.
+---
+* 快速菜单栏添加设置按钮。
+* 现在编辑器能正常响应鼠标移动到外部后的操作。
+* 修正打开谱面时部分编辑器控件颜色不正确的问题。
+* 修正 32 位程序 dll 文件版本不符导致无法更新的问题。
+* 修正添加 drag 音符时可能报错的问题。
+* 修正无法删除多个剪贴板内容的问题。
+
+# v1.7.4
+* **Re-downgrades to .NET 5, which is the last version that uses .NET 5, and all subsequent updates need to be based on this version.**
+* Built-in NET version check. The corresponding version of .NET will be downloaded and installed before updating the program.
+* Addressed an issue of abnormal pitch.
+---
+* 重新降级到 .NET 5，该版本是使用 .NET 5 的最后一个版本，后续更新均需要以该版本为基础。
+* 程序内置 .NET 版本检查，在更新程序前会下载并安装对应版本的 .NET。
+* 修正音调异常的问题。
+
+# v1.7.3
+* Addressed an issue that .NET installation script can't start. **The program has been upgraded to .NET 6. If the program does not start after the upgrade, you need to double click install_dotnet.bat to execute the download and installation of .NET**
+---
+* 修正.NET安装脚本无法启动的问题。**程序已升级至.NET 6。若升级后程序无法启动，需要双击install_dotnet.bat执行.NET的下载安装。**
+
+# v1.7.2
+* **Upgrade to NET 6. The installation script is included in the program directory, double click install_dotnet.bat to execute the download and installation of .NET.**
+* New setting to alter audio sampling rate for playback speed adaptation. This setting will cause the audio pitch to change.
+* Now the main window will not go beyond the screen edge when starting the program.
+* Addressed an issue with hover player window positioning deviation when the system taskbar is on the side.
+* Addressed an issue that the list of recent projects cannot be updated.
+* Addressed an issue of blurred fonts in some interfaces.
+* Addressed an issue that the preview window cannot be launched.
+* Addressed an issue that the parameters of generated events are incorrect.
+* Adjust the some appearance of editor.
+---
+* **升级至.NET 6。程序目录下附带安装脚本，双击install_dotnet.bat可执行.NET的下载安装。**
+* 新增调整采样率以改变播放速度的选项。该方法会使音频音调发生变化。
+* 现在启动程序时主窗口不会超出屏幕边缘。
+* 修正系统任务栏在侧边时，悬浮窗口定位有偏差的问题。
+* 修正无法更新最近打开项目列表的问题。
+* 修正部分界面字体模糊的问题。
+* 修正无法启动预览窗口的问题。
+* 修正生成事件的参数不正确的问题。
+* 调整部分编辑器外观。
+
 # v1.7.1
 * Addressed an issue that the curve tool type cannot be selected.
 * Addressed an issue of saving error when exiting the program.
