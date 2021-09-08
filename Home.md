@@ -5,3 +5,5 @@
 * 可安装以上运行库的 Windows 系统，推荐使用 Windows 10。
 ## 准备
 * 您可能需要了解[Cytus II 谱面格式](https://cytoid.wiki/zh/charting/others/chart.json.html)。
+## 下一步
+[继续阅读文档](https://github.com/Horiztar/Cylheim-Windows/wiki/Instruction)
