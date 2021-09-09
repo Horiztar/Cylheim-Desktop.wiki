@@ -1,4 +1,4 @@
-# v2.1
+# v2.1.1
 * Custom message events now support color labels.
 * Temporary tempo list is no longer shared across charts.
 * Addressed an issue that double-clicking on the title bar at the top of the screen to maximize the window would revert to its original state.
