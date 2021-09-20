@@ -1,3 +1,7 @@
+# v2.1.2
+仅商店版本
+* 添加 .cyl 文件关联，移除手动设置关联。
+
 # v2.1.1
 * Custom message events now support color labels.
 * Improved performance of event playing.
