@@ -1,10 +1,24 @@
 # v2.2
+* Improved the editor for custom message event.
+* New non-project mode.
+  * Added support for opening the json file of charts directly, so that you can browse the charts quickly, this feature depends on the non-project mode.
+  * If the chart is part of a project, please open the corresponding project instead of opening the chart directly.
+* New function to save a single chart.
+* Cytoid animation mode toggle has been moved to the toolbar, the toggle for AR editing has been removed, and AR editing has become a permanent feature.
+  * Please be alert that AR should not be used for subjective purposes, such as unwanted play speed adaptation.
+* Removed some settings.
+* Importing objects from the system clipboard now works properly.
+* Adjusted scanline animation.
+* Adjusted the order of properties in the output chart files.
+* Tweak audio reading to read files into memory in one go, no more file hogging.
+* Adjusted sidebar icons.
+---
 * 完善自定义消息提示的编辑器。
 * 新增无项目编辑模式。
   * 添加直接打开谱面 json 文件的支持，以便快速浏览谱面，该功能依赖于无项目模式。
   * 若谱面本身隶属于项目，请打开对应项目，而不要直接打开谱面。
 * 新增保存单个谱面功能。
-* Cytoid 动画模式开关已被移动至工具栏，不再设置 AR 编辑开关。
+* Cytoid 动画模式开关已被移动至工具栏，移除 AR 编辑的开关，AR 编辑变为常驻功能。
   * 请注意，切勿滥用 AR 来强制适应主观游玩。
 * 移除部分设置。
 * 从系统剪贴板导入对象现在可正常使用。
