@@ -1,3 +1,26 @@
+# v2.3
+* New feature of rendering and exporting video, which is still in beta stage.
+* New feature of dividing grid rows by bar.
+* System screen resolutions are provided to choose for perform mode.
+* Pause button in edit mode is now available.
+* Improve the processing of audio files, which will be done in the background.
+* Changed part of interface with Material Design 3.
+* Optimize the performance of spectrum view and combo counting.
+* Easter eggs of holiday have rejoined, with more surprise!
+* Addressed an issue that ratio did not apply to the separate player after changing.
+* Addressed an issue of editor when too many event tags were displayed.
+---
+* 新增渲染并导出视频的功能，该功能尚处于测试阶段。
+* 新增按小节划分格线功能。
+* 展示模式现在预置系统分辨率以供选择。
+* 编辑模式下暂停按钮现在可以暂停播放。
+* 读取音频机制改进，该过程将在后台进行。
+* 更换部分界面为 Material Design 3。
+* 优化频谱和连击数的播放性能。
+* 重新加入节日彩蛋，带来更多惊喜。
+* 修正更改播放器尺寸比例后悬浮播放器没有立刻反映更改的问题。
+* 修正编辑器事件标签过多时出现异常的问题。
+
 # v2.2
 * Improved the editor for custom message event.
 * New non-project mode.
