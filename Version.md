@@ -1,3 +1,12 @@
+# v2.3.1
+* 导出视频现已支持 ogg 音频和背景视频。
+* 修正导出视频有一定概率得到无法打开的视频的问题。
+* 修正播放谱面时可能报错的问题。
+---
+* Generating video now supports ogg audio file and background video.
+* Addressed an issue that the video generated may be invalid.
+* Addressed an issue when played the chart.
+
 # v2.3
 * New feature of rendering and exporting video, which is still in beta stage.
 * New feature of dividing grid rows by bar.
