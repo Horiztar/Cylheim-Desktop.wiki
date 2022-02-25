@@ -1,5 +1,5 @@
 # v3.0
-* 界面重新设计，修复各类问题。
+* 界面重新设计，修复各类问题。主题颜色跟随 Windows 10 以上系统设置变化。
 * 优化并简化背景模糊。
 * 优化播放机制，修复结尾卡住的问题。
 * 选中或指向音符时显示 ID。
@@ -7,7 +7,7 @@
 * 导出转换改为本地代码，移除Javascript依赖。
 * 新增解压并导入 Cytoid level。
 ---
-* Redesigned interfaces and addressed variaties of issues.
+* Redesigned interfaces and addressed variaties of issues. Theme color follows the system settings above Windows 10.
 * Optimized background blur.
 * Optimized playback and addressed an issue of getting stuck after the chart completed.
 * Now note id will display when pointing or selecting notes.
