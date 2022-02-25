@@ -1,3 +1,20 @@
+# v3.0
+* 界面重新设计，修复各类问题。
+* 优化并简化背景模糊。
+* 优化播放机制，修复结尾卡住的问题。
+* 选中或指向音符时显示 ID。
+* 对大部分输入框添加表达式和滚轮修改支持。
+* 导出转换改为本地代码，移除Javascript依赖。
+* 新增解压并导入 Cytoid level。
+---
+* Redesigned interfaces and addressed variaties of issues.
+* Optimized background blur.
+* Optimized playback and addressed an issue of getting stuck after the chart completed.
+* Now note id will display when pointing or selecting notes.
+* Add math expression and mouse wheel supporting for most of text boxes.
+* Converting of importing level changed to local codes, removed dependencies of Javascript.
+* Add extracting and exporting Cytoid level.
+
 # v2.3.1
 * 导出视频现已支持 ogg 音频和背景视频。
 * 修正导出视频有一定概率得到无法打开的视频的问题。
