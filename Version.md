@@ -1,3 +1,22 @@
+# v3.0.1
+* 修正输入框焦点问题。
+* 修正回放延迟问题。
+* 修正快捷键异常。
+* 修正 AR 功能文字描述的问题。
+* 降低合成视频时的内存需求。
+* 修正导出 Cytoid 关卡时事件丢失的问题。
+* 修正添加并应用速度后设计器没有更新的问题。
+* 修正部分翻译。
+---
+* Addressed an issue of text box focus.
+* Addressed an issue of playback offset.
+* Addressed an issue of keyboard shortcuts.
+* Addressed an issue of AR edit.
+* Decreased the memory requirements of generating video.
+* Addressed an issue that events were missed when importing Cytoid level.
+* Addressed an issue that the designer did not update after adding and applying tempos.
+* Addressed issues of translation.
+
 # v3.0
 * 界面重新设计，修复各类问题。主题颜色跟随 Windows 10 以上系统设置变化。
 * 优化并简化背景模糊。
