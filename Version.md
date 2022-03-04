@@ -1,3 +1,12 @@
+# v3.0.2
+* 修正导出 Cytoid 关卡时事件丢失的问题。
+* 修正部分界面文案有误的问题。
+* 修正菜单按钮可能消失的问题。
+---
+* Addressed an issue that events were missing when exporting Cytoid level.
+* Addressed an issue of incorrect texts.
+* Addressed an issue of missing menu button.
+
 # v3.0.1
 * 修正输入框焦点问题。
 * 修正回放延迟问题。
@@ -13,7 +22,7 @@
 * Addressed an issue of keyboard shortcuts.
 * Addressed an issue of AR edit.
 * Decreased the memory requirements of generating video.
-* Addressed an issue that events were missed when importing Cytoid level.
+* Addressed an issue that events were missing when importing Cytoid level.
 * Addressed an issue that the designer did not update after adding and applying tempos.
 * Addressed issues of translation.
 
