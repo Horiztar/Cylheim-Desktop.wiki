@@ -2,10 +2,12 @@
 * 修正导出 Cytoid 关卡时事件丢失的问题。
 * 修正部分界面文案有误的问题。
 * 修正菜单按钮可能消失的问题。
+* 修正连续视图下移动音符出现的异常。
 ---
 * Addressed an issue that events were missing when exporting Cytoid level.
 * Addressed an issue of incorrect texts.
 * Addressed an issue of missing menu button.
+* Addressed an issue when moving notes in continuous view.
 
 # v3.0.1
 * 修正输入框焦点问题。
