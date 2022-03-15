@@ -1,3 +1,22 @@
+# v3.1
+* 新增难度颜色模板、角色颜色、角色图标选择器，允许用户新增并管理自定义元素。
+* 状态栏新增当前时间信息，并随播放进度变化（仅限非分离式播放器）。
+* 优化音频播放，减少音频偶发卡顿而导致的不同步，原音频同步设置项已被弃用。
+* 提升切换速度或者再次播放时的流畅度。
+* 修正第一个 hold 音符无音效的问题。
+* 修正音符 x 为负数导致无法播放的问题。
+* 修正导出关卡时谱面转换不正确的问题。
+* 修正一些界面问题。
+---
+* New choosers for difficulty color schemes, character colors and icons, which allow users add and manage custom elements.
+* Added time information in status bar, which will change as player is running (only when using embed player).
+* Optimized audio playback to reduce occasional audio hiccups resulting in out-of-sync. Original audio sync settings have been deprecated.
+* Improved switching speed or playback fluency.
+* Addressed an issue of tap effect of first hold note.
+* Addressed an issue of playback when any notes with minus x exist.
+* Addressed an issue of conversion when exporting level.
+* Addressed some issues of interface.
+
 # v3.0.2
 * 修正导出 Cytoid 关卡时事件丢失的问题。
 * 修正部分界面文案有误的问题。
