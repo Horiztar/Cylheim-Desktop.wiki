@@ -13,7 +13,7 @@
 * Optimized audio playback to reduce occasional audio hiccups resulting in out-of-sync. Original audio sync settings have been deprecated.
 * Improved switching speed or playback fluency.
 * Addressed an issue of tap effect of first hold note.
-* Addressed an issue of playback when any notes with minus x exist.
+* Addressed an issue of playback when any notes with negative x exist.
 * Addressed an issue of conversion when exporting level.
 * Addressed some issues of interface.
 
