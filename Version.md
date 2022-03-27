@@ -1,3 +1,16 @@
+# v3.1.1
+* 更换角色图标文件，补充缺漏。
+* 修正快捷键设置界面的异常。
+* 修正导入覆盖谱面对话框的异常。
+* 修正导出视频缺少部分动画的问题。
+* 修正播放器不能正确停止的问题。
+---
+* Replaced character icon files and added missing icon.
+* Addressed an issue of keyboard settings.
+* Addressed an issue of import/overwrite dialog.
+* Addressed an issue of missing animations when generating video.
+* Addressed an issue that player could not stop properly.
+
 # v3.1
 * 新增难度颜色模板、角色颜色、角色图标选择器，允许用户新增并管理自定义元素。
 * 状态栏新增当前时间信息，并随播放进度变化（仅限非分离式播放器）。
