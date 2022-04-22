@@ -8,6 +8,16 @@
 * 修正分数溢出的问题。
 * 修正连击特效显示“0”的问题。
 * 修正欢迎页无法打开使用协议的问题。
+---
+* New function of screenshot and copying to clipboard.
+* New visualized adjustment for position function.
+* Optimized audio processing when genarating video, which will be more compatible with low memory devices.
+* Added keyboard shortcut prompt in hover tips and added more shortcuts.
+* Addressed an issue of "is_forward" property.
+* Addressed an issue of custom character colors.
+* Addressed an issue of overflowing score.
+* Addressed an issue of "0" combo effect.
+* Addressed an issue that software terms cannot open from welcome page.
 
 # v3.1.1
 * 更换角色图标文件，补充缺漏。
