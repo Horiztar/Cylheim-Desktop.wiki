@@ -6,6 +6,14 @@
 * 修正 hold 音符显示不正确的问题。
 * 修正位置函数编辑控件在页面以外时无法点击的问题。
 * 修正导出视频时频谱显示不正确的问题。
+---
+* New function for copying and resetting position function.
+* Accent color now can changed in runtime following system settings.
+* Now most of text boxes require the keyboard focus to enable the scroll-to-change.
+* Addressed an issue of logic of "start without ui" and improved the event playing.
+* Addressed an issue of long hold line.
+* Addressed an issue that position function control out of page ignored mouse clicking.
+* Addressed an issue of spectrum view when importing video.
 
 # v3.2
 * 新增截图并复制到剪贴板功能。
