@@ -1,0 +1,1 @@
+[Cylheim 官网](https://cylheim.horiztar.com/) · [GitHub Releases](https://github.com/Horiztar/Cylheim-Desktop/releases) · [使用条款与隐私说明](https://github.com/Horiztar/Cylheim-Desktop/blob/HEAD/terms-of-use-and-privacy.md)
